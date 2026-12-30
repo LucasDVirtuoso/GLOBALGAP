@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+# Raw sources identify individual producers and must never be committed
+raw/
+data/raw/
+*.xlsx
+*.xls

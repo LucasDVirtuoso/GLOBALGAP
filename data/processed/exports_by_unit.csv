@@ -1,0 +1,962 @@
+country,unit_code,unit_name,fruit,year,exports_usd,exports_kg
+Argentina,BA,Buenos Aires,lemon_lime,2018,223250.64,218685.78
+Argentina,BA,Buenos Aires,lemon_lime,2019,147011.15,187992.1
+Argentina,BA,Buenos Aires,lemon_lime,2020,148035.59,205492.94
+Argentina,BA,Buenos Aires,lemon_lime,2021,138718.84,211597.13
+Argentina,BA,Buenos Aires,lemon_lime,2022,128680.87,206759.53
+Argentina,CR,Corrientes,lemon_lime,2018,11581126.39,11344324.64
+Argentina,CR,Corrientes,lemon_lime,2019,7626204.58,9752091.33
+Argentina,CR,Corrientes,lemon_lime,2020,7679348.24,10659944.45
+Argentina,CR,Corrientes,lemon_lime,2021,7196041.16,10976599.76
+Argentina,CR,Corrientes,lemon_lime,2022,6675319.28,10725652.57
+Argentina,CT,Catamarca,lemon_lime,2018,390688.62,382700.11
+Argentina,CT,Catamarca,lemon_lime,2019,257269.54,328986.21
+Argentina,CT,Catamarca,lemon_lime,2020,259062.37,359612.57
+Argentina,CT,Catamarca,lemon_lime,2021,242758.03,370294.94
+Argentina,CT,Catamarca,lemon_lime,2022,225191.49,361829.28
+Argentina,ER,Entre Ríos,lemon_lime,2018,3097602.49,3034265.14
+Argentina,ER,Entre Ríos,lemon_lime,2019,2039780.02,2608390.68
+Argentina,ER,Entre Ríos,lemon_lime,2020,2053994.36,2851214.08
+Argentina,ER,Entre Ríos,lemon_lime,2021,1924724.24,2935909.8
+Argentina,ER,Entre Ríos,lemon_lime,2022,1785446.79,2868788.96
+Argentina,FO,Formosa,lemon_lime,2018,223250.64,218685.78
+Argentina,FO,Formosa,lemon_lime,2019,147011.15,187992.1
+Argentina,FO,Formosa,lemon_lime,2020,148035.59,205492.94
+Argentina,FO,Formosa,lemon_lime,2021,138718.84,211597.13
+Argentina,FO,Formosa,lemon_lime,2022,128680.87,206759.53
+Argentina,JY,Jujuy,lemon_lime,2018,8985837.85,8802102.47
+Argentina,JY,Jujuy,lemon_lime,2019,5917199.66,7566682.91
+Argentina,JY,Jujuy,lemon_lime,2020,5958434.09,8271089.4
+Argentina,JY,Jujuy,lemon_lime,2021,5583434.35,8516783.38
+Argentina,JY,Jujuy,lemon_lime,2022,5179404.37,8322072.62
+Argentina,MN,Misiones,lemon_lime,2018,1423222.74,1394121.82
+Argentina,MN,Misiones,lemon_lime,2019,937196.21,1198449.79
+Argentina,MN,Misiones,lemon_lime,2020,943727.15,1310017.22
+Argentina,MN,Misiones,lemon_lime,2021,884332.79,1348931.53
+Argentina,MN,Misiones,lemon_lime,2022,820340.43,1318092.27
+Argentina,MZ,Mendoza,apple,2018,2626557.73,2713317.04
+Argentina,MZ,Mendoza,apple,2019,2308151.49,3131893.04
+Argentina,MZ,Mendoza,apple,2020,6512300.72,9861978.58
+Argentina,MZ,Mendoza,apple,2021,5880441.29,8425399.12
+Argentina,MZ,Mendoza,apple,2022,4220435.57,6317963.19
+Argentina,MZ,Mendoza,grape,2018,114462.82,83295.59
+Argentina,MZ,Mendoza,grape,2019,129695.29,101904.68
+Argentina,MZ,Mendoza,grape,2020,90513.85,75408.82
+Argentina,MZ,Mendoza,grape,2021,79594.12,82599.51
+Argentina,MZ,Mendoza,grape,2022,61865.06,67436.68
+Argentina,NQ,Neuquén,apple,2018,15042165.76,15539031.92
+Argentina,NQ,Neuquén,apple,2019,13218669.05,17936195.98
+Argentina,NQ,Neuquén,apple,2020,7047162.26,10671952.38
+Argentina,NQ,Neuquén,apple,2021,6363407.6,9117385.34
+Argentina,NQ,Neuquén,apple,2022,4567064.02,6836863.64
+Argentina,RN,Río Negro,apple,2018,75471621.8,77964567.07
+Argentina,RN,Río Negro,apple,2019,66322523.49,89991948.01
+Argentina,RN,Río Negro,apple,2020,58719124.3,88921991.02
+Argentina,RN,Río Negro,apple,2021,53021870.05,75968859.73
+Argentina,RN,Río Negro,apple,2022,38054182.59,56966851.43
+Argentina,SA,Salta,lemon_lime,2018,4632450.58,4537729.83
+Argentina,SA,Salta,lemon_lime,2019,3050481.81,3900836.55
+Argentina,SA,Salta,lemon_lime,2020,3071739.31,4263977.74
+Argentina,SA,Salta,lemon_lime,2021,2878416.48,4390639.86
+Argentina,SA,Salta,lemon_lime,2022,2670127.69,4290261.07
+Argentina,SJ,San Juan,grape,2018,7515628.84,5469187.9
+Argentina,SJ,San Juan,grape,2019,8515792.62,6691060.57
+Argentina,SJ,San Juan,grape,2020,5943139.87,4951343.05
+Argentina,SJ,San Juan,grape,2021,5226149.59,5423484.01
+Argentina,SJ,San Juan,grape,2022,4062059.55,4427892.36
+Argentina,TM,Tucumán,avocado,2018,836316.02,379966.0
+Argentina,TM,Tucumán,lemon_lime,2018,248505856.46,243424604.36
+Argentina,TM,Tucumán,lemon_lime,2019,163641811.02,209258730.16
+Argentina,TM,Tucumán,lemon_lime,2020,164782159.5,228739289.21
+Argentina,TM,Tucumán,lemon_lime,2021,154411437.53,235534025.43
+Argentina,TM,Tucumán,lemon_lime,2022,143237875.82,230149243.94
+Brazil,AL,Alagoas,apple,2018,2071.0,766.0
+Brazil,AL,Alagoas,apple,2019,10787.0,4447.0
+Brazil,AL,Alagoas,apple,2020,13713.0,6041.0
+Brazil,AL,Alagoas,apple,2021,11172.0,4845.0
+Brazil,AL,Alagoas,apple,2022,12155.0,4646.0
+Brazil,AL,Alagoas,avocado,2018,14.0,5.0
+Brazil,AL,Alagoas,avocado,2019,4341.0,2763.0
+Brazil,AL,Alagoas,avocado,2020,5017.0,3651.0
+Brazil,AL,Alagoas,avocado,2021,4742.0,3062.0
+Brazil,AL,Alagoas,avocado,2022,5006.0,2697.0
+Brazil,AL,Alagoas,grape,2018,193.0,52.0
+Brazil,AL,Alagoas,grape,2019,4468.0,1379.0
+Brazil,AL,Alagoas,grape,2020,6265.0,2583.0
+Brazil,AL,Alagoas,grape,2021,5493.0,2414.0
+Brazil,AL,Alagoas,grape,2022,7857.0,2410.0
+Brazil,AL,Alagoas,lemon_lime,2018,140.0,63.0
+Brazil,AL,Alagoas,lemon_lime,2019,14182.0,8416.0
+Brazil,AL,Alagoas,lemon_lime,2020,17324.0,11165.0
+Brazil,AL,Alagoas,lemon_lime,2021,6410.0,5666.0
+Brazil,AL,Alagoas,lemon_lime,2022,7472.0,3969.0
+Brazil,AL,Alagoas,mango,2018,477.0,345.0
+Brazil,AL,Alagoas,mango,2019,3056.0,2955.0
+Brazil,AL,Alagoas,mango,2020,3395.0,3617.0
+Brazil,AL,Alagoas,mango,2021,3290.0,3372.0
+Brazil,AL,Alagoas,mango,2022,3039.0,2769.0
+Brazil,AL,Alagoas,melon,2018,116.0,90.0
+Brazil,AL,Alagoas,melon,2019,4502.0,4184.0
+Brazil,AL,Alagoas,melon,2020,9468.0,9098.0
+Brazil,AL,Alagoas,melon,2021,5885.0,6124.0
+Brazil,AL,Alagoas,melon,2022,7337.0,5930.0
+Brazil,AL,Alagoas,papaya,2019,1181.0,1171.0
+Brazil,AL,Alagoas,papaya,2020,1793.0,2037.0
+Brazil,AL,Alagoas,papaya,2021,1687.0,1748.0
+Brazil,AL,Alagoas,papaya,2022,2020.0,1576.0
+Brazil,AL,Alagoas,watermelon,2018,186.0,384.0
+Brazil,AL,Alagoas,watermelon,2019,4103.0,7971.0
+Brazil,AL,Alagoas,watermelon,2020,4755.0,10564.0
+Brazil,AL,Alagoas,watermelon,2021,4291.0,9307.0
+Brazil,AL,Alagoas,watermelon,2022,5774.0,9068.0
+Brazil,AM,Amazonas,apple,2018,790.0,140.0
+Brazil,AM,Amazonas,apple,2019,4601.0,1123.0
+Brazil,AM,Amazonas,apple,2020,8734.0,2058.0
+Brazil,AM,Amazonas,apple,2021,5060.0,1251.0
+Brazil,AM,Amazonas,apple,2022,4860.0,1036.0
+Brazil,AM,Amazonas,avocado,2018,338.0,121.0
+Brazil,AM,Amazonas,avocado,2019,1786.0,710.0
+Brazil,AM,Amazonas,avocado,2020,1395.0,594.0
+Brazil,AM,Amazonas,avocado,2021,746.0,259.0
+Brazil,AM,Amazonas,avocado,2022,819.0,200.0
+Brazil,AM,Amazonas,grape,2018,578.0,105.0
+Brazil,AM,Amazonas,grape,2019,4254.0,669.0
+Brazil,AM,Amazonas,grape,2020,2660.0,373.0
+Brazil,AM,Amazonas,grape,2021,2862.0,514.0
+Brazil,AM,Amazonas,grape,2022,1580.0,247.0
+Brazil,AM,Amazonas,lemon_lime,2018,529.0,269.0
+Brazil,AM,Amazonas,lemon_lime,2019,3220.0,1843.0
+Brazil,AM,Amazonas,lemon_lime,2020,2118.0,1385.0
+Brazil,AM,Amazonas,lemon_lime,2021,1125.0,966.0
+Brazil,AM,Amazonas,lemon_lime,2022,992.0,761.0
+Brazil,AM,Amazonas,mango,2018,848.0,340.0
+Brazil,AM,Amazonas,mango,2019,4070.0,1602.0
+Brazil,AM,Amazonas,mango,2020,4015.0,1400.0
+Brazil,AM,Amazonas,mango,2021,22249.0,8650.0
+Brazil,AM,Amazonas,mango,2022,43089.0,19572.0
+Brazil,AM,Amazonas,melon,2019,2693.0,1281.0
+Brazil,AM,Amazonas,melon,2020,6651.0,3408.0
+Brazil,AM,Amazonas,melon,2021,3543.0,2100.0
+Brazil,AM,Amazonas,melon,2022,3798.0,1821.0
+Brazil,AM,Amazonas,papaya,2018,626.0,353.0
+Brazil,AM,Amazonas,papaya,2019,2307.0,1314.0
+Brazil,AM,Amazonas,papaya,2020,1681.0,1027.0
+Brazil,AM,Amazonas,papaya,2021,955.0,624.0
+Brazil,AM,Amazonas,papaya,2022,959.0,595.0
+Brazil,AP,Amapá,apple,2019,626.0,163.0
+Brazil,AP,Amapá,apple,2020,2799.0,956.0
+Brazil,AP,Amapá,apple,2021,2812.0,918.0
+Brazil,AP,Amapá,apple,2022,2153.0,646.0
+Brazil,AP,Amapá,avocado,2019,223.0,85.0
+Brazil,AP,Amapá,avocado,2020,292.0,115.0
+Brazil,AP,Amapá,avocado,2021,529.0,152.0
+Brazil,AP,Amapá,avocado,2022,205.0,69.0
+Brazil,AP,Amapá,grape,2019,385.0,65.0
+Brazil,AP,Amapá,grape,2020,1152.0,194.0
+Brazil,AP,Amapá,grape,2021,1332.0,235.0
+Brazil,AP,Amapá,grape,2022,909.0,158.0
+Brazil,AP,Amapá,lemon_lime,2019,355.0,206.0
+Brazil,AP,Amapá,lemon_lime,2020,672.0,428.0
+Brazil,AP,Amapá,lemon_lime,2021,717.0,443.0
+Brazil,AP,Amapá,lemon_lime,2022,501.0,322.0
+Brazil,AP,Amapá,mango,2019,421.0,140.0
+Brazil,AP,Amapá,mango,2020,764.0,244.0
+Brazil,AP,Amapá,mango,2021,594.0,232.0
+Brazil,AP,Amapá,mango,2022,1072.0,475.0
+Brazil,AP,Amapá,melon,2019,315.0,135.0
+Brazil,AP,Amapá,melon,2020,2109.0,1097.0
+Brazil,AP,Amapá,melon,2021,2143.0,1175.0
+Brazil,AP,Amapá,melon,2022,1609.0,721.0
+Brazil,AP,Amapá,papaya,2019,168.0,70.0
+Brazil,AP,Amapá,papaya,2020,504.0,252.0
+Brazil,AP,Amapá,papaya,2021,455.0,241.0
+Brazil,AP,Amapá,papaya,2022,306.0,120.0
+Brazil,BA,Bahia,apple,2018,4461.0,2864.0
+Brazil,BA,Bahia,apple,2019,18776.0,9571.0
+Brazil,BA,Bahia,apple,2020,21387.0,11906.0
+Brazil,BA,Bahia,apple,2021,58950.0,50484.0
+Brazil,BA,Bahia,apple,2022,20514.0,8597.0
+Brazil,BA,Bahia,avocado,2018,84348.0,66435.0
+Brazil,BA,Bahia,avocado,2019,414439.0,397908.0
+Brazil,BA,Bahia,avocado,2020,520316.0,460173.0
+Brazil,BA,Bahia,avocado,2021,258985.0,169657.0
+Brazil,BA,Bahia,avocado,2022,87486.0,59072.0
+Brazil,BA,Bahia,grape,2018,19584458.0,8829961.0
+Brazil,BA,Bahia,grape,2019,27530109.0,12667460.0
+Brazil,BA,Bahia,grape,2020,30793785.0,14644838.0
+Brazil,BA,Bahia,grape,2021,43338033.0,21990636.0
+Brazil,BA,Bahia,grape,2022,31675465.0,15629000.0
+Brazil,BA,Bahia,lemon_lime,2018,19950722.0,25241591.0
+Brazil,BA,Bahia,lemon_lime,2019,19899210.0,25307249.0
+Brazil,BA,Bahia,lemon_lime,2020,21838535.0,24774751.0
+Brazil,BA,Bahia,lemon_lime,2021,25246252.0,30000458.0
+Brazil,BA,Bahia,lemon_lime,2022,32094132.0,32759530.0
+Brazil,BA,Bahia,mango,2018,92422695.0,85409934.0
+Brazil,BA,Bahia,mango,2019,106076027.0,99232043.0
+Brazil,BA,Bahia,mango,2020,123158071.0,114008806.0
+Brazil,BA,Bahia,mango,2021,114947869.0,125189711.0
+Brazil,BA,Bahia,mango,2022,92827894.0,106596999.0
+Brazil,BA,Bahia,melon,2018,108233.0,173016.0
+Brazil,BA,Bahia,melon,2019,269867.0,696870.0
+Brazil,BA,Bahia,melon,2020,277595.0,674586.0
+Brazil,BA,Bahia,melon,2021,135735.0,477527.0
+Brazil,BA,Bahia,melon,2022,231484.0,429076.0
+Brazil,BA,Bahia,papaya,2018,5692454.0,4928125.0
+Brazil,BA,Bahia,papaya,2019,6476092.0,5731249.0
+Brazil,BA,Bahia,papaya,2020,5385896.0,5066118.0
+Brazil,BA,Bahia,papaya,2021,7814701.0,7096545.0
+Brazil,BA,Bahia,papaya,2022,4852631.0,3870522.0
+Brazil,BA,Bahia,watermelon,2018,1562.0,6400.0
+Brazil,BA,Bahia,watermelon,2019,5364.0,16292.0
+Brazil,BA,Bahia,watermelon,2020,7450.0,19493.0
+Brazil,BA,Bahia,watermelon,2021,38152.0,91903.0
+Brazil,BA,Bahia,watermelon,2022,9992.0,15880.0
+Brazil,CE,Ceará,apple,2018,1147.0,483.0
+Brazil,CE,Ceará,apple,2019,8816.0,4419.0
+Brazil,CE,Ceará,apple,2020,12519.0,5553.0
+Brazil,CE,Ceará,apple,2021,355788.0,448029.0
+Brazil,CE,Ceará,apple,2022,8577.0,3460.0
+Brazil,CE,Ceará,avocado,2018,180.0,72.0
+Brazil,CE,Ceará,avocado,2019,2104.0,1432.0
+Brazil,CE,Ceará,avocado,2020,2713.0,1721.0
+Brazil,CE,Ceará,avocado,2021,2667.0,1525.0
+Brazil,CE,Ceará,avocado,2022,2617.0,1346.0
+Brazil,CE,Ceará,grape,2018,990.0,289.0
+Brazil,CE,Ceará,grape,2019,5582.0,1796.0
+Brazil,CE,Ceará,grape,2020,6268.0,1893.0
+Brazil,CE,Ceará,grape,2021,7051.0,1743.0
+Brazil,CE,Ceará,grape,2022,5701.0,1415.0
+Brazil,CE,Ceará,lemon_lime,2018,56319.0,47766.0
+Brazil,CE,Ceará,lemon_lime,2019,3470.0,2015.0
+Brazil,CE,Ceará,lemon_lime,2020,73414.0,93155.0
+Brazil,CE,Ceará,lemon_lime,2021,179263.0,181969.0
+Brazil,CE,Ceará,lemon_lime,2022,161761.0,149075.0
+Brazil,CE,Ceará,mango,2018,1199089.0,1732889.0
+Brazil,CE,Ceará,mango,2019,1591219.0,2801989.0
+Brazil,CE,Ceará,mango,2020,1828114.0,3323445.0
+Brazil,CE,Ceará,mango,2021,1458490.0,3081171.0
+Brazil,CE,Ceará,mango,2022,1525327.0,2076255.0
+Brazil,CE,Ceará,melon,2018,63025648.0,86229182.0
+Brazil,CE,Ceará,melon,2019,41453484.0,61600339.0
+Brazil,CE,Ceará,melon,2020,50493216.0,71193976.0
+Brazil,CE,Ceará,melon,2021,57025101.0,77235337.0
+Brazil,CE,Ceará,melon,2022,53441780.0,64267535.0
+Brazil,CE,Ceará,papaya,2018,1563353.0,1568381.0
+Brazil,CE,Ceará,papaya,2019,563097.0,604080.0
+Brazil,CE,Ceará,papaya,2020,1304452.0,1405469.0
+Brazil,CE,Ceará,papaya,2021,406994.0,433480.0
+Brazil,CE,Ceará,papaya,2022,553436.0,448939.0
+Brazil,CE,Ceará,watermelon,2018,15815612.0,26629622.0
+Brazil,CE,Ceará,watermelon,2019,9309820.0,19254390.0
+Brazil,CE,Ceará,watermelon,2020,8301618.0,16829385.0
+Brazil,CE,Ceará,watermelon,2021,10446459.0,20970518.0
+Brazil,CE,Ceará,watermelon,2022,10231399.0,15869825.0
+Brazil,DF,Distrito Federal,apple,2020,8666.0,4914.0
+Brazil,DF,Distrito Federal,lemon_lime,2018,1003.0,3443.0
+Brazil,DF,Distrito Federal,lemon_lime,2019,1720.0,5940.0
+Brazil,DF,Distrito Federal,lemon_lime,2020,683.0,2100.0
+Brazil,DF,Distrito Federal,lemon_lime,2021,508.0,1760.0
+Brazil,DF,Distrito Federal,lemon_lime,2022,1399.0,4730.0
+Brazil,DF,Distrito Federal,mango,2019,186761.0,121944.0
+Brazil,DF,Distrito Federal,mango,2020,18841.0,20569.0
+Brazil,DF,Distrito Federal,mango,2021,154702.0,139945.0
+Brazil,DF,Distrito Federal,melon,2020,9880.0,5040.0
+Brazil,DF,Distrito Federal,papaya,2019,154505.0,148004.0
+Brazil,DF,Distrito Federal,papaya,2020,2541.0,2100.0
+Brazil,ES,Espírito Santo,apple,2018,19229.0,12578.0
+Brazil,ES,Espírito Santo,apple,2019,63396.0,34936.0
+Brazil,ES,Espírito Santo,apple,2020,45673.0,26681.0
+Brazil,ES,Espírito Santo,apple,2021,46847.0,28779.0
+Brazil,ES,Espírito Santo,apple,2022,43192.0,23626.0
+Brazil,ES,Espírito Santo,avocado,2018,536638.0,402159.0
+Brazil,ES,Espírito Santo,avocado,2019,319323.0,258383.0
+Brazil,ES,Espírito Santo,avocado,2020,83395.0,64487.0
+Brazil,ES,Espírito Santo,avocado,2021,56700.0,41913.0
+Brazil,ES,Espírito Santo,avocado,2022,11987.0,10039.0
+Brazil,ES,Espírito Santo,grape,2018,9265.0,3309.0
+Brazil,ES,Espírito Santo,grape,2019,28973.0,9757.0
+Brazil,ES,Espírito Santo,grape,2020,23507.0,7827.0
+Brazil,ES,Espírito Santo,grape,2021,26613.0,9295.0
+Brazil,ES,Espírito Santo,grape,2022,28923.0,8446.0
+Brazil,ES,Espírito Santo,lemon_lime,2018,129886.0,155313.0
+Brazil,ES,Espírito Santo,lemon_lime,2019,15751.0,10950.0
+Brazil,ES,Espírito Santo,lemon_lime,2020,215749.0,299482.0
+Brazil,ES,Espírito Santo,lemon_lime,2021,274878.0,481223.0
+Brazil,ES,Espírito Santo,lemon_lime,2022,43270.0,36938.0
+Brazil,ES,Espírito Santo,mango,2018,79832.0,55158.0
+Brazil,ES,Espírito Santo,mango,2019,271689.0,236369.0
+Brazil,ES,Espírito Santo,mango,2020,42366.0,34612.0
+Brazil,ES,Espírito Santo,mango,2021,121343.0,80072.0
+Brazil,ES,Espírito Santo,mango,2022,559962.0,347787.0
+Brazil,ES,Espírito Santo,melon,2018,11446.0,10834.0
+Brazil,ES,Espírito Santo,melon,2019,42707.0,35068.0
+Brazil,ES,Espírito Santo,melon,2020,32656.0,31148.0
+Brazil,ES,Espírito Santo,melon,2021,34671.0,31495.0
+Brazil,ES,Espírito Santo,melon,2022,41219.0,27783.0
+Brazil,ES,Espírito Santo,papaya,2018,22906694.0,18816746.0
+Brazil,ES,Espírito Santo,papaya,2019,21301823.0,18554319.0
+Brazil,ES,Espírito Santo,papaya,2020,20995977.0,19899020.0
+Brazil,ES,Espírito Santo,papaya,2021,24862042.0,24026364.0
+Brazil,ES,Espírito Santo,papaya,2022,23998071.0,18884574.0
+Brazil,ES,Espírito Santo,watermelon,2018,10122.0,17933.0
+Brazil,ES,Espírito Santo,watermelon,2019,37903.0,67845.0
+Brazil,ES,Espírito Santo,watermelon,2020,27376.0,54566.0
+Brazil,ES,Espírito Santo,watermelon,2021,31178.0,53501.0
+Brazil,ES,Espírito Santo,watermelon,2022,38104.0,50702.0
+Brazil,GO,Goiás,apple,2021,438.0,1368.0
+Brazil,GO,Goiás,avocado,2018,3070.0,1584.0
+Brazil,GO,Goiás,avocado,2019,137696.0,89314.0
+Brazil,GO,Goiás,avocado,2020,32932.0,34682.0
+Brazil,GO,Goiás,avocado,2021,1526.0,3904.0
+Brazil,GO,Goiás,avocado,2022,77.0,40.0
+Brazil,GO,Goiás,grape,2020,2541.0,3697.0
+Brazil,GO,Goiás,grape,2021,104.0,450.0
+Brazil,GO,Goiás,lemon_lime,2018,1368391.0,1631880.0
+Brazil,GO,Goiás,lemon_lime,2019,2203918.0,2640843.0
+Brazil,GO,Goiás,lemon_lime,2020,1953557.0,2908510.0
+Brazil,GO,Goiás,lemon_lime,2021,619256.0,1065200.0
+Brazil,GO,Goiás,lemon_lime,2022,2149.0,9440.0
+Brazil,GO,Goiás,mango,2018,1751786.0,2269968.0
+Brazil,GO,Goiás,mango,2019,2356718.0,2994517.0
+Brazil,GO,Goiás,mango,2020,2998607.0,4127154.0
+Brazil,GO,Goiás,mango,2021,455147.0,275516.0
+Brazil,GO,Goiás,mango,2022,45317.0,31632.0
+Brazil,GO,Goiás,melon,2022,4341.0,2496.0
+Brazil,GO,Goiás,papaya,2019,37051.0,32034.0
+Brazil,GO,Goiás,papaya,2020,65563.0,96961.0
+Brazil,GO,Goiás,papaya,2021,140750.0,97634.0
+Brazil,GO,Goiás,papaya,2022,41777.0,25496.0
+Brazil,GO,Goiás,watermelon,2018,174369.0,2656430.0
+Brazil,GO,Goiás,watermelon,2019,199455.0,2854560.0
+Brazil,GO,Goiás,watermelon,2020,181733.0,3710561.0
+Brazil,GO,Goiás,watermelon,2021,108108.0,2270604.0
+Brazil,GO,Goiás,watermelon,2022,189411.0,2766995.0
+Brazil,MA,Maranhão,apple,2018,11709.0,5327.0
+Brazil,MA,Maranhão,apple,2019,65858.0,33096.0
+Brazil,MA,Maranhão,apple,2020,64131.0,32714.0
+Brazil,MA,Maranhão,apple,2021,65390.0,32917.0
+Brazil,MA,Maranhão,apple,2022,71854.0,33726.0
+Brazil,MA,Maranhão,avocado,2018,1917.0,1210.0
+Brazil,MA,Maranhão,avocado,2019,14089.0,9081.0
+Brazil,MA,Maranhão,avocado,2020,15104.0,10553.0
+Brazil,MA,Maranhão,avocado,2021,15917.0,9418.0
+Brazil,MA,Maranhão,avocado,2022,17906.0,9547.0
+Brazil,MA,Maranhão,grape,2018,4065.0,1630.0
+Brazil,MA,Maranhão,grape,2019,23566.0,8649.0
+Brazil,MA,Maranhão,grape,2020,25722.0,9788.0
+Brazil,MA,Maranhão,grape,2021,25827.0,9219.0
+Brazil,MA,Maranhão,grape,2022,22701.0,6947.0
+Brazil,MA,Maranhão,lemon_lime,2018,1688.0,1346.0
+Brazil,MA,Maranhão,lemon_lime,2019,9602.0,8325.0
+Brazil,MA,Maranhão,lemon_lime,2020,10003.0,9057.0
+Brazil,MA,Maranhão,lemon_lime,2021,10751.0,9321.0
+Brazil,MA,Maranhão,lemon_lime,2022,13389.0,8507.0
+Brazil,MA,Maranhão,mango,2018,3910.0,3074.0
+Brazil,MA,Maranhão,mango,2019,21551.0,16848.0
+Brazil,MA,Maranhão,mango,2020,24536.0,20469.0
+Brazil,MA,Maranhão,mango,2021,25945.0,24476.0
+Brazil,MA,Maranhão,mango,2022,28920.0,26609.0
+Brazil,MA,Maranhão,melon,2018,4878.0,3486.0
+Brazil,MA,Maranhão,melon,2019,28346.0,23607.0
+Brazil,MA,Maranhão,melon,2020,33692.0,37115.0
+Brazil,MA,Maranhão,melon,2021,43302.0,41100.0
+Brazil,MA,Maranhão,melon,2022,45482.0,33282.0
+Brazil,MA,Maranhão,papaya,2018,2006.0,1441.0
+Brazil,MA,Maranhão,papaya,2019,8747.0,6296.0
+Brazil,MA,Maranhão,papaya,2020,9692.0,7891.0
+Brazil,MA,Maranhão,papaya,2021,8844.0,7289.0
+Brazil,MA,Maranhão,papaya,2022,11570.0,8072.0
+Brazil,MA,Maranhão,watermelon,2018,9397.0,14037.0
+Brazil,MA,Maranhão,watermelon,2019,51390.0,85652.0
+Brazil,MA,Maranhão,watermelon,2020,46025.0,72158.0
+Brazil,MA,Maranhão,watermelon,2021,36916.0,64587.0
+Brazil,MA,Maranhão,watermelon,2022,40665.0,60779.0
+Brazil,MG,Minas Gerais,avocado,2018,1110596.0,335760.0
+Brazil,MG,Minas Gerais,avocado,2019,688858.0,405983.0
+Brazil,MG,Minas Gerais,avocado,2020,619681.0,285699.0
+Brazil,MG,Minas Gerais,avocado,2021,1179183.0,586800.0
+Brazil,MG,Minas Gerais,avocado,2022,213124.0,195620.0
+Brazil,MG,Minas Gerais,grape,2021,130.0,25.0
+Brazil,MG,Minas Gerais,lemon_lime,2018,1622446.0,1966764.0
+Brazil,MG,Minas Gerais,lemon_lime,2019,1538672.0,1906470.0
+Brazil,MG,Minas Gerais,lemon_lime,2020,2081624.0,2415943.0
+Brazil,MG,Minas Gerais,lemon_lime,2021,3259790.0,3957399.0
+Brazil,MG,Minas Gerais,lemon_lime,2022,3047213.0,3370578.0
+Brazil,MG,Minas Gerais,mango,2018,162361.0,73136.0
+Brazil,MG,Minas Gerais,mango,2019,73307.0,35811.0
+Brazil,MG,Minas Gerais,mango,2020,47352.0,19914.0
+Brazil,MG,Minas Gerais,mango,2021,202971.0,283391.0
+Brazil,MG,Minas Gerais,mango,2022,100208.0,103536.0
+Brazil,MG,Minas Gerais,melon,2018,43864.0,51480.0
+Brazil,MG,Minas Gerais,melon,2019,20974.0,34320.0
+Brazil,MG,Minas Gerais,papaya,2018,150665.0,139550.0
+Brazil,MG,Minas Gerais,papaya,2019,239535.0,255693.0
+Brazil,MG,Minas Gerais,papaya,2020,777392.0,959626.0
+Brazil,MG,Minas Gerais,papaya,2021,1213552.0,1499282.0
+Brazil,MG,Minas Gerais,papaya,2022,720145.0,659088.0
+Brazil,MG,Minas Gerais,watermelon,2018,2112.0,30230.0
+Brazil,MG,Minas Gerais,watermelon,2020,35.0,40.0
+Brazil,MS,Mato Grosso do Sul,avocado,2020,3858.0,28080.0
+Brazil,MS,Mato Grosso do Sul,avocado,2021,3418.0,27162.0
+Brazil,MS,Mato Grosso do Sul,grape,2020,20057.0,53310.0
+Brazil,MS,Mato Grosso do Sul,grape,2021,8168.0,17472.0
+Brazil,MS,Mato Grosso do Sul,watermelon,2018,35405.0,1046380.0
+Brazil,MS,Mato Grosso do Sul,watermelon,2019,15610.0,429100.0
+Brazil,MS,Mato Grosso do Sul,watermelon,2020,30989.0,1059420.0
+Brazil,MS,Mato Grosso do Sul,watermelon,2021,28364.0,767500.0
+Brazil,MS,Mato Grosso do Sul,watermelon,2022,2348.0,91140.0
+Brazil,PA,Pará,apple,2018,2784.0,1250.0
+Brazil,PA,Pará,apple,2019,15198.0,6993.0
+Brazil,PA,Pará,apple,2020,27984.0,12601.0
+Brazil,PA,Pará,apple,2021,24034.0,13008.0
+Brazil,PA,Pará,apple,2022,20951.0,8980.0
+Brazil,PA,Pará,avocado,2018,30335.0,19251.0
+Brazil,PA,Pará,avocado,2019,2579.0,1380.0
+Brazil,PA,Pará,avocado,2020,3815.0,2145.0
+Brazil,PA,Pará,avocado,2021,3383.0,2205.0
+Brazil,PA,Pará,avocado,2022,3840.0,1485.0
+Brazil,PA,Pará,grape,2018,2336.0,497.0
+Brazil,PA,Pará,grape,2019,7675.0,1760.0
+Brazil,PA,Pará,grape,2020,9507.0,2659.0
+Brazil,PA,Pará,grape,2021,10030.0,3555.0
+Brazil,PA,Pará,grape,2022,9874.0,2517.0
+Brazil,PA,Pará,lemon_lime,2018,1343.0,815.0
+Brazil,PA,Pará,lemon_lime,2019,43595.0,162844.0
+Brazil,PA,Pará,lemon_lime,2020,983749.0,1002402.0
+Brazil,PA,Pará,lemon_lime,2021,3902221.0,1975437.0
+Brazil,PA,Pará,lemon_lime,2022,4821547.0,2717183.0
+Brazil,PA,Pará,mango,2018,37888.0,23789.0
+Brazil,PA,Pará,mango,2019,6044.0,3581.0
+Brazil,PA,Pará,mango,2020,10042.0,6714.0
+Brazil,PA,Pará,mango,2021,8854.0,7757.0
+Brazil,PA,Pará,mango,2022,9737.0,6076.0
+Brazil,PA,Pará,melon,2018,1241.0,686.0
+Brazil,PA,Pará,melon,2019,6778.0,4530.0
+Brazil,PA,Pará,melon,2020,12678.0,9677.0
+Brazil,PA,Pará,melon,2021,8877.0,7812.0
+Brazil,PA,Pará,melon,2022,12929.0,8114.0
+Brazil,PA,Pará,papaya,2018,1099.0,600.0
+Brazil,PA,Pará,papaya,2019,2465.0,1513.0
+Brazil,PA,Pará,papaya,2020,3043.0,2007.0
+Brazil,PA,Pará,papaya,2021,1777.0,1526.0
+Brazil,PA,Pará,papaya,2022,3347.0,2032.0
+Brazil,PA,Pará,watermelon,2018,1896.0,2655.0
+Brazil,PA,Pará,watermelon,2019,6827.0,10523.0
+Brazil,PA,Pará,watermelon,2020,5271.0,8781.0
+Brazil,PA,Pará,watermelon,2021,12918.0,98128.0
+Brazil,PA,Pará,watermelon,2022,7780.0,37565.0
+Brazil,PB,Paraíba,avocado,2020,16932.0,8455.0
+Brazil,PB,Paraíba,mango,2018,350836.0,192000.0
+Brazil,PB,Paraíba,mango,2019,637135.0,367789.0
+Brazil,PB,Paraíba,mango,2020,504921.0,268820.0
+Brazil,PB,Paraíba,mango,2021,390103.0,211200.0
+Brazil,PB,Paraíba,mango,2022,250697.0,172800.0
+Brazil,PB,Paraíba,melon,2019,136241.0,197120.0
+Brazil,PB,Paraíba,melon,2021,143813.0,150332.0
+Brazil,PB,Paraíba,melon,2022,17765.0,18746.0
+Brazil,PB,Paraíba,papaya,2018,5714064.0,3869846.0
+Brazil,PB,Paraíba,papaya,2019,4483140.0,4102829.0
+Brazil,PB,Paraíba,papaya,2020,3105777.0,3129780.0
+Brazil,PB,Paraíba,papaya,2021,4097174.0,3711705.0
+Brazil,PB,Paraíba,papaya,2022,4500982.0,3333202.0
+Brazil,PE,Pernambuco,apple,2018,1374.0,577.0
+Brazil,PE,Pernambuco,apple,2019,4571.0,1944.0
+Brazil,PE,Pernambuco,apple,2020,3372.0,1564.0
+Brazil,PE,Pernambuco,apple,2021,5312.0,2462.0
+Brazil,PE,Pernambuco,apple,2022,3506.0,1322.0
+Brazil,PE,Pernambuco,avocado,2018,768.0,299.0
+Brazil,PE,Pernambuco,avocado,2019,49865.0,33337.0
+Brazil,PE,Pernambuco,avocado,2020,864212.0,471989.0
+Brazil,PE,Pernambuco,avocado,2021,1621229.0,989268.0
+Brazil,PE,Pernambuco,avocado,2022,2579249.0,1483670.0
+Brazil,PE,Pernambuco,grape,2018,71434295.0,30668081.0
+Brazil,PE,Pernambuco,grape,2019,64487530.0,31791518.0
+Brazil,PE,Pernambuco,grape,2020,76326804.0,33911287.0
+Brazil,PE,Pernambuco,grape,2021,112896198.0,53136619.0
+Brazil,PE,Pernambuco,grape,2022,78804791.0,35702293.0
+Brazil,PE,Pernambuco,lemon_lime,2018,16682121.0,15168604.0
+Brazil,PE,Pernambuco,lemon_lime,2019,13413841.0,13258883.0
+Brazil,PE,Pernambuco,lemon_lime,2020,15312679.0,14698370.0
+Brazil,PE,Pernambuco,lemon_lime,2021,17767313.0,16915370.0
+Brazil,PE,Pernambuco,lemon_lime,2022,17884760.0,15474254.0
+Brazil,PE,Pernambuco,mango,2018,60688552.0,62606325.0
+Brazil,PE,Pernambuco,mango,2019,84265260.0,85445009.0
+Brazil,PE,Pernambuco,mango,2020,95597863.0,98175665.0
+Brazil,PE,Pernambuco,mango,2021,109451476.0,120546938.0
+Brazil,PE,Pernambuco,mango,2022,93809002.0,104233271.0
+Brazil,PE,Pernambuco,melon,2018,1067309.0,1603856.0
+Brazil,PE,Pernambuco,melon,2019,636047.0,1122176.0
+Brazil,PE,Pernambuco,melon,2020,881453.0,1744478.0
+Brazil,PE,Pernambuco,melon,2021,3327013.0,6246053.0
+Brazil,PE,Pernambuco,melon,2022,4387062.0,7131401.0
+Brazil,PE,Pernambuco,papaya,2018,166.0,321.0
+Brazil,PE,Pernambuco,papaya,2019,5412.0,4031.0
+Brazil,PE,Pernambuco,papaya,2020,5599.0,6875.0
+Brazil,PE,Pernambuco,papaya,2021,614.0,1717.0
+Brazil,PE,Pernambuco,papaya,2022,253.0,267.0
+Brazil,PE,Pernambuco,watermelon,2018,473.0,900.0
+Brazil,PE,Pernambuco,watermelon,2019,2041.0,5300.0
+Brazil,PE,Pernambuco,watermelon,2020,194178.0,383776.0
+Brazil,PE,Pernambuco,watermelon,2021,1199929.0,2544700.0
+Brazil,PE,Pernambuco,watermelon,2022,1122474.0,1569920.0
+Brazil,PR,Paraná,apple,2018,5640.0,4046.0
+Brazil,PR,Paraná,apple,2019,25431.0,20351.0
+Brazil,PR,Paraná,apple,2020,26215.0,22954.0
+Brazil,PR,Paraná,apple,2021,22523.0,20096.0
+Brazil,PR,Paraná,apple,2022,34220.0,26713.0
+Brazil,PR,Paraná,avocado,2018,365.0,416.0
+Brazil,PR,Paraná,avocado,2019,751024.0,827041.0
+Brazil,PR,Paraná,avocado,2020,2242772.0,1378205.0
+Brazil,PR,Paraná,avocado,2021,3149149.0,1596675.0
+Brazil,PR,Paraná,avocado,2022,3376962.0,2200386.0
+Brazil,PR,Paraná,grape,2018,68076.0,53066.0
+Brazil,PR,Paraná,grape,2019,178117.0,263611.0
+Brazil,PR,Paraná,grape,2020,283904.0,258361.0
+Brazil,PR,Paraná,grape,2021,481645.0,386206.0
+Brazil,PR,Paraná,grape,2022,667342.0,302544.0
+Brazil,PR,Paraná,lemon_lime,2018,45428.0,82371.0
+Brazil,PR,Paraná,lemon_lime,2019,310913.0,500130.0
+Brazil,PR,Paraná,lemon_lime,2020,503533.0,861776.0
+Brazil,PR,Paraná,lemon_lime,2021,1858499.0,3568938.0
+Brazil,PR,Paraná,lemon_lime,2022,3481917.0,5038772.0
+Brazil,PR,Paraná,mango,2018,241950.0,195071.0
+Brazil,PR,Paraná,mango,2019,213908.0,274774.0
+Brazil,PR,Paraná,mango,2020,826548.0,1142386.0
+Brazil,PR,Paraná,mango,2021,1562315.0,2449347.0
+Brazil,PR,Paraná,mango,2022,618965.0,735850.0
+Brazil,PR,Paraná,melon,2018,31112.0,73080.0
+Brazil,PR,Paraná,melon,2019,45979.0,87437.0
+Brazil,PR,Paraná,melon,2020,19837.0,20769.0
+Brazil,PR,Paraná,melon,2021,18092.0,20165.0
+Brazil,PR,Paraná,melon,2022,27070.0,22834.0
+Brazil,PR,Paraná,papaya,2018,1619.0,2620.0
+Brazil,PR,Paraná,papaya,2019,15042.0,30977.0
+Brazil,PR,Paraná,papaya,2020,276216.0,557608.0
+Brazil,PR,Paraná,papaya,2021,516861.0,819313.0
+Brazil,PR,Paraná,papaya,2022,147551.0,167939.0
+Brazil,PR,Paraná,watermelon,2018,293434.0,2095902.0
+Brazil,PR,Paraná,watermelon,2019,239293.0,1702110.0
+Brazil,PR,Paraná,watermelon,2020,2133664.0,6561006.0
+Brazil,PR,Paraná,watermelon,2021,1820388.0,6095100.0
+Brazil,PR,Paraná,watermelon,2022,669184.0,2743693.0
+Brazil,RJ,Rio de Janeiro,apple,2018,6486.0,2903.0
+Brazil,RJ,Rio de Janeiro,apple,2019,30908.0,16018.0
+Brazil,RJ,Rio de Janeiro,apple,2020,44737.0,24671.0
+Brazil,RJ,Rio de Janeiro,apple,2021,30676.0,17893.0
+Brazil,RJ,Rio de Janeiro,apple,2022,27654.0,11607.0
+Brazil,RJ,Rio de Janeiro,avocado,2018,8554.0,5321.0
+Brazil,RJ,Rio de Janeiro,avocado,2019,9632.0,6390.0
+Brazil,RJ,Rio de Janeiro,avocado,2020,13731.0,9169.0
+Brazil,RJ,Rio de Janeiro,avocado,2021,5332.0,3659.0
+Brazil,RJ,Rio de Janeiro,avocado,2022,5707.0,3150.0
+Brazil,RJ,Rio de Janeiro,grape,2018,3822.0,1418.0
+Brazil,RJ,Rio de Janeiro,grape,2019,20786.0,6821.0
+Brazil,RJ,Rio de Janeiro,grape,2020,21851.0,7548.0
+Brazil,RJ,Rio de Janeiro,grape,2021,15526.0,5763.0
+Brazil,RJ,Rio de Janeiro,grape,2022,20382.0,5771.0
+Brazil,RJ,Rio de Janeiro,lemon_lime,2018,4007.0,2524.0
+Brazil,RJ,Rio de Janeiro,lemon_lime,2019,30271.0,14061.0
+Brazil,RJ,Rio de Janeiro,lemon_lime,2020,57613.0,58799.0
+Brazil,RJ,Rio de Janeiro,lemon_lime,2021,181480.0,199223.0
+Brazil,RJ,Rio de Janeiro,lemon_lime,2022,211141.0,281617.0
+Brazil,RJ,Rio de Janeiro,mango,2018,296167.0,139261.0
+Brazil,RJ,Rio de Janeiro,mango,2019,147796.0,128830.0
+Brazil,RJ,Rio de Janeiro,mango,2020,191003.0,111377.0
+Brazil,RJ,Rio de Janeiro,mango,2021,486317.0,700959.0
+Brazil,RJ,Rio de Janeiro,mango,2022,384923.0,340362.0
+Brazil,RJ,Rio de Janeiro,melon,2018,9214.0,9839.0
+Brazil,RJ,Rio de Janeiro,melon,2019,30774.0,25567.0
+Brazil,RJ,Rio de Janeiro,melon,2020,35690.0,31310.0
+Brazil,RJ,Rio de Janeiro,melon,2021,27630.0,40351.0
+Brazil,RJ,Rio de Janeiro,melon,2022,63403.0,110743.0
+Brazil,RJ,Rio de Janeiro,papaya,2018,20466.0,9631.0
+Brazil,RJ,Rio de Janeiro,papaya,2019,4622.0,3776.0
+Brazil,RJ,Rio de Janeiro,papaya,2020,7975.0,7787.0
+Brazil,RJ,Rio de Janeiro,papaya,2021,4252.0,3949.0
+Brazil,RJ,Rio de Janeiro,papaya,2022,14387.0,8640.0
+Brazil,RJ,Rio de Janeiro,watermelon,2018,1812.0,2699.0
+Brazil,RJ,Rio de Janeiro,watermelon,2019,15712.0,23883.0
+Brazil,RJ,Rio de Janeiro,watermelon,2020,22458.0,37631.0
+Brazil,RJ,Rio de Janeiro,watermelon,2021,15022.0,26029.0
+Brazil,RJ,Rio de Janeiro,watermelon,2022,19051.0,20775.0
+Brazil,RN,Rio Grande do Norte,avocado,2020,12643.0,15500.0
+Brazil,RN,Rio Grande do Norte,grape,2022,23.0,13.0
+Brazil,RN,Rio Grande do Norte,lemon_lime,2018,32769.0,23760.0
+Brazil,RN,Rio Grande do Norte,mango,2018,6954982.0,7804598.0
+Brazil,RN,Rio Grande do Norte,mango,2019,7401152.0,8636381.0
+Brazil,RN,Rio Grande do Norte,mango,2020,7487265.0,9143905.0
+Brazil,RN,Rio Grande do Norte,mango,2021,6388576.0,8193015.0
+Brazil,RN,Rio Grande do Norte,mango,2022,5361510.0,8195400.0
+Brazil,RN,Rio Grande do Norte,melon,2018,70794758.0,108158334.0
+Brazil,RN,Rio Grande do Norte,melon,2019,116906170.0,186789292.0
+Brazil,RN,Rio Grande do Norte,melon,2020,95298176.0,161149811.0
+Brazil,RN,Rio Grande do Norte,melon,2021,103875990.0,172930510.0
+Brazil,RN,Rio Grande do Norte,melon,2022,97662771.0,149914758.0
+Brazil,RN,Rio Grande do Norte,papaya,2018,12811277.0,12497395.0
+Brazil,RN,Rio Grande do Norte,papaya,2019,12674097.0,13608232.0
+Brazil,RN,Rio Grande do Norte,papaya,2020,8955587.0,10602602.0
+Brazil,RN,Rio Grande do Norte,papaya,2021,8510666.0,9192834.0
+Brazil,RN,Rio Grande do Norte,papaya,2022,11203618.0,9923938.0
+Brazil,RN,Rio Grande do Norte,watermelon,2018,15077024.0,33519798.0
+Brazil,RN,Rio Grande do Norte,watermelon,2019,33495410.0,75630243.0
+Brazil,RN,Rio Grande do Norte,watermelon,2020,32577048.0,74421393.0
+Brazil,RN,Rio Grande do Norte,watermelon,2021,37949190.0,81194349.0
+Brazil,RN,Rio Grande do Norte,watermelon,2022,44055352.0,78147634.0
+Brazil,RR,Roraima,apple,2018,623.0,256.0
+Brazil,RR,Roraima,apple,2019,104.0,76.0
+Brazil,RR,Roraima,apple,2020,7404.0,4968.0
+Brazil,RR,Roraima,apple,2021,9152.0,6454.0
+Brazil,RR,Roraima,apple,2022,11797.0,6582.0
+Brazil,RR,Roraima,avocado,2018,60.0,40.0
+Brazil,RR,Roraima,avocado,2020,1966.0,1658.0
+Brazil,RR,Roraima,avocado,2021,2569.0,1847.0
+Brazil,RR,Roraima,avocado,2022,3921.0,2440.0
+Brazil,RR,Roraima,grape,2018,362.0,64.0
+Brazil,RR,Roraima,grape,2020,3754.0,1432.0
+Brazil,RR,Roraima,grape,2021,7631.0,3116.0
+Brazil,RR,Roraima,grape,2022,12934.0,3902.0
+Brazil,RR,Roraima,lemon_lime,2018,19.0,10.0
+Brazil,RR,Roraima,lemon_lime,2020,2697.0,3364.0
+Brazil,RR,Roraima,lemon_lime,2021,8902.0,24460.0
+Brazil,RR,Roraima,lemon_lime,2022,17830.0,40869.0
+Brazil,RR,Roraima,mango,2021,781.0,3100.0
+Brazil,RR,Roraima,mango,2022,3089.0,7856.0
+Brazil,RR,Roraima,melon,2020,145.0,401.0
+Brazil,RR,Roraima,melon,2021,620.0,1383.0
+Brazil,RR,Roraima,melon,2022,1211.0,2190.0
+Brazil,RR,Roraima,papaya,2020,14.0,40.0
+Brazil,RR,Roraima,watermelon,2019,915.0,2080.0
+Brazil,RR,Roraima,watermelon,2020,1389.0,7650.0
+Brazil,RR,Roraima,watermelon,2021,1061.0,4045.0
+Brazil,RR,Roraima,watermelon,2022,3473.0,20350.0
+Brazil,RS,Rio Grande do Sul,apple,2018,37365217.0,49245400.0
+Brazil,RS,Rio Grande do Sul,apple,2019,31722640.0,41886038.0
+Brazil,RS,Rio Grande do Sul,apple,2020,35785587.0,54579186.0
+Brazil,RS,Rio Grande do Sul,apple,2021,62319164.0,82325964.0
+Brazil,RS,Rio Grande do Sul,apple,2022,20434467.0,29320511.0
+Brazil,RS,Rio Grande do Sul,avocado,2018,666.0,382.0
+Brazil,RS,Rio Grande do Sul,avocado,2019,61642.0,33666.0
+Brazil,RS,Rio Grande do Sul,avocado,2020,120839.0,64948.0
+Brazil,RS,Rio Grande do Sul,avocado,2021,188418.0,126042.0
+Brazil,RS,Rio Grande do Sul,avocado,2022,325423.0,233932.0
+Brazil,RS,Rio Grande do Sul,grape,2018,137810.0,69959.0
+Brazil,RS,Rio Grande do Sul,grape,2019,64933.0,28378.0
+Brazil,RS,Rio Grande do Sul,grape,2020,73783.0,72492.0
+Brazil,RS,Rio Grande do Sul,grape,2021,68471.0,39374.0
+Brazil,RS,Rio Grande do Sul,grape,2022,16239.0,4119.0
+Brazil,RS,Rio Grande do Sul,lemon_lime,2018,138341.0,174807.0
+Brazil,RS,Rio Grande do Sul,lemon_lime,2019,204607.0,276567.0
+Brazil,RS,Rio Grande do Sul,lemon_lime,2020,754413.0,864257.0
+Brazil,RS,Rio Grande do Sul,lemon_lime,2021,1588643.0,1650390.0
+Brazil,RS,Rio Grande do Sul,lemon_lime,2022,372432.0,412928.0
+Brazil,RS,Rio Grande do Sul,mango,2018,210578.0,170072.0
+Brazil,RS,Rio Grande do Sul,mango,2019,1487992.0,1240536.0
+Brazil,RS,Rio Grande do Sul,mango,2020,2591497.0,2255427.0
+Brazil,RS,Rio Grande do Sul,mango,2021,1188305.0,1154794.0
+Brazil,RS,Rio Grande do Sul,mango,2022,226263.0,210999.0
+Brazil,RS,Rio Grande do Sul,melon,2018,136388.0,216722.0
+Brazil,RS,Rio Grande do Sul,melon,2019,179974.0,263836.0
+Brazil,RS,Rio Grande do Sul,melon,2020,397082.0,592439.0
+Brazil,RS,Rio Grande do Sul,melon,2021,239288.0,341515.0
+Brazil,RS,Rio Grande do Sul,melon,2022,204883.0,245517.0
+Brazil,RS,Rio Grande do Sul,papaya,2018,90275.0,92842.0
+Brazil,RS,Rio Grande do Sul,papaya,2019,214496.0,193615.0
+Brazil,RS,Rio Grande do Sul,papaya,2020,132797.0,184125.0
+Brazil,RS,Rio Grande do Sul,papaya,2021,177291.0,216619.0
+Brazil,RS,Rio Grande do Sul,papaya,2022,322580.0,237108.0
+Brazil,RS,Rio Grande do Sul,watermelon,2018,110128.0,227081.0
+Brazil,RS,Rio Grande do Sul,watermelon,2019,41473.0,261036.0
+Brazil,RS,Rio Grande do Sul,watermelon,2020,235076.0,563761.0
+Brazil,RS,Rio Grande do Sul,watermelon,2021,373519.0,698541.0
+Brazil,RS,Rio Grande do Sul,watermelon,2022,118771.0,513359.0
+Brazil,SC,Santa Catarina,apple,2018,14928240.0,21578694.0
+Brazil,SC,Santa Catarina,apple,2019,10281888.0,14343128.0
+Brazil,SC,Santa Catarina,apple,2020,4984974.0,7712776.0
+Brazil,SC,Santa Catarina,apple,2021,10556371.0,15868979.0
+Brazil,SC,Santa Catarina,apple,2022,3610879.0,5500914.0
+Brazil,SC,Santa Catarina,avocado,2018,440.0,358.0
+Brazil,SC,Santa Catarina,avocado,2019,15414.0,16524.0
+Brazil,SC,Santa Catarina,avocado,2020,143279.0,76499.0
+Brazil,SC,Santa Catarina,avocado,2021,118964.0,53466.0
+Brazil,SC,Santa Catarina,avocado,2022,1708635.0,1089189.0
+Brazil,SC,Santa Catarina,grape,2018,1590.0,475.0
+Brazil,SC,Santa Catarina,grape,2019,6118.0,1975.0
+Brazil,SC,Santa Catarina,grape,2020,30622.0,4596.0
+Brazil,SC,Santa Catarina,grape,2021,361632.0,245334.0
+Brazil,SC,Santa Catarina,grape,2022,364965.0,240447.0
+Brazil,SC,Santa Catarina,lemon_lime,2018,826799.0,934932.0
+Brazil,SC,Santa Catarina,lemon_lime,2019,1655206.0,2259072.0
+Brazil,SC,Santa Catarina,lemon_lime,2020,459594.0,612225.0
+Brazil,SC,Santa Catarina,lemon_lime,2021,1159417.0,1405076.0
+Brazil,SC,Santa Catarina,lemon_lime,2022,2367236.0,2578973.0
+Brazil,SC,Santa Catarina,mango,2018,23674.0,22754.0
+Brazil,SC,Santa Catarina,mango,2019,2633482.0,2898573.0
+Brazil,SC,Santa Catarina,mango,2020,33504.0,29515.0
+Brazil,SC,Santa Catarina,mango,2021,372108.0,298364.0
+Brazil,SC,Santa Catarina,mango,2022,261174.0,264058.0
+Brazil,SC,Santa Catarina,melon,2018,70649.0,225367.0
+Brazil,SC,Santa Catarina,melon,2019,31405.0,43552.0
+Brazil,SC,Santa Catarina,melon,2020,19200.0,22355.0
+Brazil,SC,Santa Catarina,melon,2021,22634.0,27312.0
+Brazil,SC,Santa Catarina,melon,2022,28057.0,15465.0
+Brazil,SC,Santa Catarina,papaya,2018,6219.0,11697.0
+Brazil,SC,Santa Catarina,papaya,2019,81715.0,182592.0
+Brazil,SC,Santa Catarina,papaya,2020,143506.0,292703.0
+Brazil,SC,Santa Catarina,papaya,2021,949460.0,1137952.0
+Brazil,SC,Santa Catarina,papaya,2022,1713782.0,1157333.0
+Brazil,SC,Santa Catarina,watermelon,2018,103252.0,844998.0
+Brazil,SC,Santa Catarina,watermelon,2019,189600.0,1491155.0
+Brazil,SC,Santa Catarina,watermelon,2020,348691.0,1987713.0
+Brazil,SC,Santa Catarina,watermelon,2021,433807.0,1363865.0
+Brazil,SC,Santa Catarina,watermelon,2022,810413.0,3089350.0
+Brazil,SE,Sergipe,apple,2021,350.0,200.0
+Brazil,SE,Sergipe,avocado,2021,5.0,5.0
+Brazil,SE,Sergipe,grape,2021,241.0,78.0
+Brazil,SE,Sergipe,lemon_lime,2018,521181.0,531360.0
+Brazil,SE,Sergipe,lemon_lime,2019,443012.0,498960.0
+Brazil,SE,Sergipe,lemon_lime,2020,133062.0,166320.0
+Brazil,SE,Sergipe,lemon_lime,2021,16.0,30.0
+Brazil,SE,Sergipe,lemon_lime,2022,149865.0,129600.0
+Brazil,SE,Sergipe,mango,2018,58728.0,62040.0
+Brazil,SE,Sergipe,mango,2021,27650.0,21178.0
+Brazil,SE,Sergipe,melon,2021,52.0,50.0
+Brazil,SE,Sergipe,papaya,2021,66.0,25.0
+Brazil,SE,Sergipe,watermelon,2021,18.0,50.0
+Brazil,SP,São Paulo,apple,2018,49686.0,35918.0
+Brazil,SP,São Paulo,apple,2019,201400.0,102353.0
+Brazil,SP,São Paulo,apple,2020,212797.0,114046.0
+Brazil,SP,São Paulo,apple,2021,289066.0,224666.0
+Brazil,SP,São Paulo,apple,2022,186981.0,98135.0
+Brazil,SP,São Paulo,avocado,2018,14566477.0,6709404.0
+Brazil,SP,São Paulo,avocado,2019,17046710.0,8161535.0
+Brazil,SP,São Paulo,avocado,2020,8507761.0,4646685.0
+Brazil,SP,São Paulo,avocado,2021,8314077.0,4914849.0
+Brazil,SP,São Paulo,avocado,2022,8718513.0,5456972.0
+Brazil,SP,São Paulo,grape,2018,594494.0,212616.0
+Brazil,SP,São Paulo,grape,2019,987497.0,244191.0
+Brazil,SP,São Paulo,grape,2020,1360127.0,245136.0
+Brazil,SP,São Paulo,grape,2021,2309936.0,757341.0
+Brazil,SP,São Paulo,grape,2022,2281100.0,650938.0
+Brazil,SP,São Paulo,lemon_lime,2018,47862884.0,51181140.0
+Brazil,SP,São Paulo,lemon_lime,2019,51131673.0,57754740.0
+Brazil,SP,São Paulo,lemon_lime,2020,57794302.0,70644044.0
+Brazil,SP,São Paulo,lemon_lime,2021,69066022.0,83501096.0
+Brazil,SP,São Paulo,lemon_lime,2022,88361290.0,93234759.0
+Brazil,SP,São Paulo,mango,2018,14250815.0,9624855.0
+Brazil,SP,São Paulo,mango,2019,14423623.0,11393937.0
+Brazil,SP,São Paulo,mango,2020,12048497.0,10531824.0
+Brazil,SP,São Paulo,mango,2021,11469600.0,9886979.0
+Brazil,SP,São Paulo,mango,2022,9856760.0,7992120.0
+Brazil,SP,São Paulo,melon,2018,524969.0,641052.0
+Brazil,SP,São Paulo,melon,2019,511694.0,709786.0
+Brazil,SP,São Paulo,melon,2020,405058.0,732613.0
+Brazil,SP,São Paulo,melon,2021,164266.0,342606.0
+Brazil,SP,São Paulo,melon,2022,199139.0,116552.0
+Brazil,SP,São Paulo,papaya,2018,1069187.0,718515.0
+Brazil,SP,São Paulo,papaya,2019,1004870.0,776867.0
+Brazil,SP,São Paulo,papaya,2020,1432320.0,1484513.0
+Brazil,SP,São Paulo,papaya,2021,1985533.0,2042327.0
+Brazil,SP,São Paulo,papaya,2022,1559238.0,1104342.0
+Brazil,SP,São Paulo,watermelon,2018,80594.0,564211.0
+Brazil,SP,São Paulo,watermelon,2019,242930.0,1145324.0
+Brazil,SP,São Paulo,watermelon,2020,230367.0,1702149.0
+Brazil,SP,São Paulo,watermelon,2021,232184.0,1756939.0
+Brazil,SP,São Paulo,watermelon,2022,237438.0,682259.0
+Brazil,TO,Tocantins,watermelon,2020,17674.0,416950.0
+Chile,I,Tarapacá,apple,2018,87900.0,71850.0
+Chile,I,Tarapacá,apple,2019,19300.0,21050.4
+Chile,I,Tarapacá,apple,2020,150500.0,169226.4
+Chile,I,Tarapacá,apple,2021,283200.0,263467.4
+Chile,I,Tarapacá,avocado,2021,134800.0,48000.0
+Chile,I,Tarapacá,avocado,2022,99000.0,47161.6
+Chile,I,Tarapacá,grape,2018,35100.0,37392.0
+Chile,I,Tarapacá,grape,2019,186500.0,138547.2
+Chile,I,Tarapacá,grape,2022,59600.0,51000.0
+Chile,I,Tarapacá,lemon_lime,2021,16800.0,24480.0
+Chile,II,Antofagasta,apple,2018,421500.0,356897.3
+Chile,II,Antofagasta,apple,2019,136300.0,162058.4
+Chile,II,Antofagasta,apple,2020,230400.0,225617.6
+Chile,II,Antofagasta,apple,2021,159100.0,136756.0
+Chile,II,Antofagasta,apple,2022,22500.0,22344.0
+Chile,II,Antofagasta,grape,2018,1338700.0,648221.1
+Chile,II,Antofagasta,grape,2019,84700.0,38576.0
+Chile,II,Antofagasta,grape,2022,70800.0,30210.8
+Chile,III,Atacama,apple,2018,1116000.0,1169200.0
+Chile,III,Atacama,apple,2019,150500.0,155506.1
+Chile,III,Atacama,apple,2020,670100.0,716808.0
+Chile,III,Atacama,apple,2021,178700.0,240325.0
+Chile,III,Atacama,apple,2022,102900.0,199730.4
+Chile,III,Atacama,grape,2018,188449500.0,99567300.0
+Chile,III,Atacama,grape,2019,170931200.0,87663500.0
+Chile,III,Atacama,grape,2020,166114100.0,89100100.0
+Chile,III,Atacama,grape,2021,192936900.0,92957700.0
+Chile,III,Atacama,grape,2022,174953700.0,95214200.0
+Chile,III,Atacama,lemon_lime,2018,51700.0,48960.0
+Chile,III,Atacama,lemon_lime,2019,445500.0,778034.7
+Chile,III,Atacama,lemon_lime,2020,57900.0,69350.4
+Chile,III,Atacama,lemon_lime,2021,385100.0,620920.0
+Chile,III,Atacama,lemon_lime,2022,108400.0,142416.0
+Chile,IV,Coquimbo,apple,2018,1790900.0,2034200.0
+Chile,IV,Coquimbo,apple,2019,1511200.0,1587600.0
+Chile,IV,Coquimbo,apple,2020,950400.0,959345.4
+Chile,IV,Coquimbo,apple,2021,1014700.0,878279.5
+Chile,IV,Coquimbo,apple,2022,1290400.0,1598600.0
+Chile,IV,Coquimbo,avocado,2018,78141600.0,33606700.0
+Chile,IV,Coquimbo,avocado,2019,72181900.0,27736000.0
+Chile,IV,Coquimbo,avocado,2020,48556600.0,17486800.0
+Chile,IV,Coquimbo,avocado,2021,60427200.0,27439300.0
+Chile,IV,Coquimbo,avocado,2022,21094900.0,10009700.0
+Chile,IV,Coquimbo,grape,2018,213400600.0,121544800.0
+Chile,IV,Coquimbo,grape,2019,220860200.0,111056300.0
+Chile,IV,Coquimbo,grape,2020,159433100.0,93675200.0
+Chile,IV,Coquimbo,grape,2021,198295000.0,106710000.0
+Chile,IV,Coquimbo,grape,2022,165702500.0,102479500.0
+Chile,IV,Coquimbo,lemon_lime,2018,57776900.0,39493100.0
+Chile,IV,Coquimbo,lemon_lime,2019,25492700.0,25880500.0
+Chile,IV,Coquimbo,lemon_lime,2020,38596000.0,37306700.0
+Chile,IV,Coquimbo,lemon_lime,2021,36550700.0,45509500.0
+Chile,IV,Coquimbo,lemon_lime,2022,20312200.0,24877500.0
+Chile,IX,La Araucanía,apple,2018,73989100.0,61087900.0
+Chile,IX,La Araucanía,apple,2019,66264000.0,55688700.0
+Chile,IX,La Araucanía,apple,2020,70456500.0,65478300.0
+Chile,IX,La Araucanía,apple,2021,70777800.0,63081800.0
+Chile,IX,La Araucanía,apple,2022,61681100.0,59899000.0
+Chile,IX,La Araucanía,avocado,2018,101100.0,45408.0
+Chile,IX,La Araucanía,grape,2018,71700.0,53136.0
+Chile,IX,La Araucanía,grape,2019,550000.0,212118.8
+Chile,IX,La Araucanía,grape,2020,48600.0,37392.0
+Chile,IX,La Araucanía,grape,2021,102800.0,72775.0
+Chile,IX,La Araucanía,grape,2022,123900.0,66744.0
+Chile,IX,La Araucanía,lemon_lime,2020,224600.0,221794.0
+Chile,RM,Metropolitana de Santiago,apple,2018,36060400.0,36436200.0
+Chile,RM,Metropolitana de Santiago,apple,2019,8902300.0,10334900.0
+Chile,RM,Metropolitana de Santiago,apple,2020,9883100.0,11957700.0
+Chile,RM,Metropolitana de Santiago,apple,2021,8525100.0,9680800.0
+Chile,RM,Metropolitana de Santiago,apple,2022,2401700.0,2893400.0
+Chile,RM,Metropolitana de Santiago,avocado,2018,27853800.0,11760800.0
+Chile,RM,Metropolitana de Santiago,avocado,2019,22759100.0,8717200.0
+Chile,RM,Metropolitana de Santiago,avocado,2020,27993900.0,7565000.0
+Chile,RM,Metropolitana de Santiago,avocado,2021,22321500.0,4160700.0
+Chile,RM,Metropolitana de Santiago,avocado,2022,14102400.0,6709700.0
+Chile,RM,Metropolitana de Santiago,grape,2018,218104100.0,118712100.0
+Chile,RM,Metropolitana de Santiago,grape,2019,192546000.0,87087200.0
+Chile,RM,Metropolitana de Santiago,grape,2020,185412100.0,97331000.0
+Chile,RM,Metropolitana de Santiago,grape,2021,138052600.0,69318200.0
+Chile,RM,Metropolitana de Santiago,grape,2022,95272600.0,61462800.0
+Chile,RM,Metropolitana de Santiago,lemon_lime,2018,14172700.0,9849500.0
+Chile,RM,Metropolitana de Santiago,lemon_lime,2019,10998400.0,10739000.0
+Chile,RM,Metropolitana de Santiago,lemon_lime,2020,17284700.0,18702900.0
+Chile,RM,Metropolitana de Santiago,lemon_lime,2021,10181500.0,14141600.0
+Chile,RM,Metropolitana de Santiago,lemon_lime,2022,3227900.0,3826800.0
+Chile,RM,Metropolitana de Santiago,mango,2018,1500.0,365.0
+Chile,RM,Metropolitana de Santiago,mango,2019,10600.0,539.0
+Chile,RM,Metropolitana de Santiago,mango,2020,1600.0,472.0
+Chile,RM,Metropolitana de Santiago,mango,2022,600.0,128.0
+Chile,RM,Metropolitana de Santiago,melon,2018,500.0,158.0
+Chile,RM,Metropolitana de Santiago,melon,2019,600.0,180.0
+Chile,RM,Metropolitana de Santiago,melon,2020,200.0,81.0
+Chile,RM,Metropolitana de Santiago,papaya,2018,200.0,100.0
+Chile,RM,Metropolitana de Santiago,watermelon,2018,300.0,173.0
+Chile,RM,Metropolitana de Santiago,watermelon,2019,1000.0,490.0
+Chile,RM,Metropolitana de Santiago,watermelon,2020,300.0,190.0
+Chile,V,Valparaíso,apple,2018,14283000.0,14212600.0
+Chile,V,Valparaíso,apple,2019,13067100.0,15225000.0
+Chile,V,Valparaíso,apple,2020,10716800.0,12108500.0
+Chile,V,Valparaíso,apple,2021,6501500.0,7412900.0
+Chile,V,Valparaíso,apple,2022,7974200.0,9270400.0
+Chile,V,Valparaíso,avocado,2018,210701400.0,83192700.0
+Chile,V,Valparaíso,avocado,2019,273322200.0,103836400.0
+Chile,V,Valparaíso,avocado,2020,201323000.0,68810400.0
+Chile,V,Valparaíso,avocado,2021,164048800.0,63281400.0
+Chile,V,Valparaíso,avocado,2022,201915800.0,87265400.0
+Chile,V,Valparaíso,grape,2018,294522700.0,180460300.0
+Chile,V,Valparaíso,grape,2019,308698400.0,162763600.0
+Chile,V,Valparaíso,grape,2020,227901500.0,136709600.0
+Chile,V,Valparaíso,grape,2021,206388400.0,125973000.0
+Chile,V,Valparaíso,grape,2022,196713300.0,149273100.0
+Chile,V,Valparaíso,lemon_lime,2018,38323500.0,24203900.0
+Chile,V,Valparaíso,lemon_lime,2019,37964300.0,35049800.0
+Chile,V,Valparaíso,lemon_lime,2020,37231100.0,32628000.0
+Chile,V,Valparaíso,lemon_lime,2021,31527400.0,36939700.0
+Chile,V,Valparaíso,lemon_lime,2022,21773400.0,22774100.0
+Chile,V,Valparaíso,mango,2018,18800.0,7711.0
+Chile,V,Valparaíso,mango,2019,20700.0,6264.0
+Chile,VI,O'Higgins,apple,2018,258747200.0,285209700.0
+Chile,VI,O'Higgins,apple,2019,221972000.0,252926700.0
+Chile,VI,O'Higgins,apple,2020,191971700.0,217202700.0
+Chile,VI,O'Higgins,apple,2021,204033700.0,222016100.0
+Chile,VI,O'Higgins,apple,2022,167654300.0,206579100.0
+Chile,VI,O'Higgins,avocado,2018,8276200.0,3897700.0
+Chile,VI,O'Higgins,avocado,2019,10078400.0,4241200.0
+Chile,VI,O'Higgins,avocado,2020,7169000.0,2948500.0
+Chile,VI,O'Higgins,avocado,2021,5972400.0,3000600.0
+Chile,VI,O'Higgins,avocado,2022,10156400.0,5006900.0
+Chile,VI,O'Higgins,grape,2018,304650900.0,198912600.0
+Chile,VI,O'Higgins,grape,2019,354114400.0,201152300.0
+Chile,VI,O'Higgins,grape,2020,290542400.0,185329900.0
+Chile,VI,O'Higgins,grape,2021,170523300.0,125201200.0
+Chile,VI,O'Higgins,grape,2022,220629500.0,192035400.0
+Chile,VI,O'Higgins,lemon_lime,2018,18749000.0,12266500.0
+Chile,VI,O'Higgins,lemon_lime,2019,11577600.0,13931200.0
+Chile,VI,O'Higgins,lemon_lime,2020,4304200.0,4057400.0
+Chile,VI,O'Higgins,lemon_lime,2021,572600.0,646715.6
+Chile,VI,O'Higgins,lemon_lime,2022,1277800.0,1539400.0
+Chile,VI,O'Higgins,mango,2019,5800.0,1620.0
+Chile,VII,Maule,apple,2018,325785400.0,353641800.0
+Chile,VII,Maule,apple,2019,295628100.0,324546700.0
+Chile,VII,Maule,apple,2020,287048900.0,335309300.0
+Chile,VII,Maule,apple,2021,311391600.0,327982000.0
+Chile,VII,Maule,apple,2022,254112900.0,306931300.0
+Chile,VII,Maule,avocado,2018,31500.0,21742.4
+Chile,VII,Maule,avocado,2019,103500.0,45120.0
+Chile,VII,Maule,avocado,2020,241000.0,72000.0
+Chile,VII,Maule,avocado,2022,64700.0,34863.2
+Chile,VII,Maule,grape,2018,6084900.0,3879100.0
+Chile,VII,Maule,grape,2019,3783200.0,2301000.0
+Chile,VII,Maule,grape,2020,2532800.0,1810400.0
+Chile,VII,Maule,grape,2021,11764700.0,4841900.0
+Chile,VII,Maule,grape,2022,9177800.0,4354400.0
+Chile,VII,Maule,lemon_lime,2019,109200.0,111072.0
+Chile,VII,Maule,lemon_lime,2020,96100.0,80286.0
+Chile,VII,Maule,lemon_lime,2021,220400.0,305460.0
+Chile,VII,Maule,lemon_lime,2022,734600.0,920679.5
+Chile,VIII,Biobío,apple,2018,25721600.0,21443000.0
+Chile,VIII,Biobío,apple,2019,9168500.0,9982600.0
+Chile,VIII,Biobío,apple,2020,10375700.0,9933200.0
+Chile,VIII,Biobío,apple,2021,8295500.0,7260800.0
+Chile,VIII,Biobío,apple,2022,9903900.0,9391400.0
+Chile,VIII,Biobío,avocado,2019,204700.0,66560.0
+Chile,VIII,Biobío,avocado,2020,21500.0,436.0
+Chile,VIII,Biobío,avocado,2021,34700.0,22880.0
+Chile,VIII,Biobío,avocado,2022,120200.0,24853.4
+Chile,VIII,Biobío,grape,2018,687000.0,484458.9
+Chile,VIII,Biobío,grape,2020,110500.0,50184.0
+Chile,VIII,Biobío,grape,2021,217800.0,68329.0
+Chile,VIII,Biobío,grape,2022,1716700.0,948732.6
+Chile,VIII,Biobío,lemon_lime,2018,14200.0,4980.0
+Chile,VIII,Biobío,lemon_lime,2020,98800.0,71827.2
+Chile,VIII,Biobío,mango,2019,100.0,3.0
+Chile,X,Los Lagos,apple,2019,424700.0,327278.4
+Chile,X,Los Lagos,apple,2020,66300.0,63628.8
+Chile,X,Los Lagos,avocado,2022,45700.0,22418.0
+Chile,X,Los Lagos,grape,2018,78900.0,49972.0
+Chile,X,Los Lagos,grape,2019,19600.0,13284.0
+Chile,X,Los Lagos,grape,2020,25200.0,18696.0
+Chile,X,Los Lagos,lemon_lime,2018,51600.0,24768.0
+Chile,XI,Aysén,apple,2019,90900.0,96999.9
+Chile,XI,Aysén,apple,2020,24900.0,20580.0
+Chile,XI,Aysén,grape,2019,62800.0,37392.0
+Chile,XI,Aysén,grape,2022,135500.0,46198.8
+Chile,XII,Magallanes,apple,2019,14100.0,21403.2
+Chile,XII,Magallanes,grape,2018,27000.0,17712.0
+Chile,XIV,Los Ríos,apple,2020,65700.0,63378.0
+Chile,XIV,Los Ríos,apple,2022,11300.0,22638.0
+Chile,XIV,Los Ríos,grape,2020,36200.0,18696.0
+Chile,XV,Arica y Parinacota,apple,2022,198400.0,181926.5
+Chile,XV,Arica y Parinacota,grape,2021,47000.0,22500.8
+Chile,XVI,Ñuble,apple,2019,1927300.0,2473200.0
+Chile,XVI,Ñuble,apple,2020,5517800.0,5780100.0
+Chile,XVI,Ñuble,apple,2021,3479100.0,4782400.0
+Chile,XVI,Ñuble,apple,2022,4586000.0,5447100.0
+Chile,XVI,Ñuble,grape,2020,24300.0,15940.8
+Chile,XVI,Ñuble,grape,2021,28300.0,13940.0

@@ -1,0 +1,365 @@
+country,unit_code,unit_name,fruit,year,certified_records
+Argentina,BA,Buenos Aires,apple,2018,8
+Argentina,BA,Buenos Aires,apple,2019,7
+Argentina,BA,Buenos Aires,apple,2020,6
+Argentina,BA,Buenos Aires,apple,2021,7
+Argentina,BA,Buenos Aires,apple,2022,5
+Argentina,BA,Buenos Aires,avocado,2022,1
+Argentina,BA,Buenos Aires,grape,2018,3
+Argentina,BA,Buenos Aires,grape,2019,3
+Argentina,BA,Buenos Aires,grape,2020,2
+Argentina,BA,Buenos Aires,grape,2021,1
+Argentina,BA,Buenos Aires,grape,2022,1
+Argentina,BA,Buenos Aires,lemon_lime,2018,2
+Argentina,BA,Buenos Aires,lemon_lime,2019,4
+Argentina,BA,Buenos Aires,lemon_lime,2020,3
+Argentina,BA,Buenos Aires,lemon_lime,2021,2
+Argentina,BA,Buenos Aires,lemon_lime,2022,2
+Argentina,BA,Buenos Aires,mango,2018,1
+Argentina,BA,Buenos Aires,mango,2019,1
+Argentina,BA,Buenos Aires,mango,2020,1
+Argentina,BA,Buenos Aires,mango,2021,1
+Argentina,CB,Córdoba,grape,2020,1
+Argentina,CT,Catamarca,lemon_lime,2020,1
+Argentina,ER,Entre Ríos,lemon_lime,2018,3
+Argentina,ER,Entre Ríos,lemon_lime,2019,3
+Argentina,ER,Entre Ríos,lemon_lime,2020,1
+Argentina,ER,Entre Ríos,lemon_lime,2021,3
+Argentina,ER,Entre Ríos,lemon_lime,2022,1
+Argentina,JY,Jujuy,lemon_lime,2018,2
+Argentina,JY,Jujuy,lemon_lime,2019,4
+Argentina,JY,Jujuy,lemon_lime,2020,3
+Argentina,JY,Jujuy,lemon_lime,2021,2
+Argentina,JY,Jujuy,lemon_lime,2022,1
+Argentina,MN,Misiones,lemon_lime,2018,2
+Argentina,MN,Misiones,lemon_lime,2019,2
+Argentina,MN,Misiones,lemon_lime,2020,3
+Argentina,MN,Misiones,lemon_lime,2021,3
+Argentina,MN,Misiones,lemon_lime,2022,2
+Argentina,MZ,Mendoza,apple,2018,1
+Argentina,MZ,Mendoza,apple,2019,1
+Argentina,MZ,Mendoza,apple,2020,1
+Argentina,MZ,Mendoza,apple,2021,1
+Argentina,MZ,Mendoza,apple,2022,1
+Argentina,MZ,Mendoza,grape,2018,2
+Argentina,MZ,Mendoza,grape,2019,2
+Argentina,NQ,Neuquén,apple,2018,20
+Argentina,NQ,Neuquén,apple,2019,17
+Argentina,NQ,Neuquén,apple,2020,18
+Argentina,NQ,Neuquén,apple,2021,19
+Argentina,NQ,Neuquén,apple,2022,19
+Argentina,NQ,Neuquén,grape,2018,1
+Argentina,RN,Río Negro,apple,2018,80
+Argentina,RN,Río Negro,apple,2019,79
+Argentina,RN,Río Negro,apple,2020,70
+Argentina,RN,Río Negro,apple,2021,66
+Argentina,RN,Río Negro,apple,2022,68
+Argentina,SA,Salta,lemon_lime,2018,5
+Argentina,SA,Salta,lemon_lime,2019,2
+Argentina,SA,Salta,lemon_lime,2020,3
+Argentina,SA,Salta,lemon_lime,2021,5
+Argentina,SA,Salta,lemon_lime,2022,5
+Argentina,SF,Santa Fe,lemon_lime,2018,1
+Argentina,SF,Santa Fe,lemon_lime,2019,2
+Argentina,SF,Santa Fe,lemon_lime,2020,1
+Argentina,SF,Santa Fe,lemon_lime,2021,2
+Argentina,SF,Santa Fe,lemon_lime,2022,2
+Argentina,SJ,San Juan,grape,2018,3
+Argentina,SJ,San Juan,grape,2019,2
+Argentina,SJ,San Juan,grape,2021,1
+Argentina,SJ,San Juan,grape,2022,1
+Argentina,SJ,San Juan,lemon_lime,2022,1
+Argentina,TM,Tucumán,avocado,2022,1
+Argentina,TM,Tucumán,grape,2020,2
+Argentina,TM,Tucumán,lemon_lime,2018,57
+Argentina,TM,Tucumán,lemon_lime,2019,66
+Argentina,TM,Tucumán,lemon_lime,2020,72
+Argentina,TM,Tucumán,lemon_lime,2021,82
+Argentina,TM,Tucumán,lemon_lime,2022,69
+Brazil,AM,Amazonas,lemon_lime,2018,1
+Brazil,AM,Amazonas,lemon_lime,2019,1
+Brazil,AM,Amazonas,lemon_lime,2020,1
+Brazil,BA,Bahia,grape,2018,18
+Brazil,BA,Bahia,grape,2019,20
+Brazil,BA,Bahia,grape,2020,20
+Brazil,BA,Bahia,grape,2021,26
+Brazil,BA,Bahia,grape,2022,34
+Brazil,BA,Bahia,lemon_lime,2018,29
+Brazil,BA,Bahia,lemon_lime,2019,39
+Brazil,BA,Bahia,lemon_lime,2020,45
+Brazil,BA,Bahia,lemon_lime,2021,48
+Brazil,BA,Bahia,lemon_lime,2022,12
+Brazil,BA,Bahia,mango,2022,48
+Brazil,BA,Bahia,melon,2022,1
+Brazil,BA,Bahia,papaya,2018,4
+Brazil,BA,Bahia,papaya,2019,4
+Brazil,BA,Bahia,papaya,2020,3
+Brazil,BA,Bahia,papaya,2021,3
+Brazil,BA,Bahia,papaya,2022,5
+Brazil,CE,Ceará,avocado,2018,4
+Brazil,CE,Ceará,avocado,2019,3
+Brazil,CE,Ceará,avocado,2020,3
+Brazil,CE,Ceará,avocado,2021,4
+Brazil,CE,Ceará,grape,2018,1
+Brazil,CE,Ceará,grape,2019,1
+Brazil,CE,Ceará,grape,2020,1
+Brazil,CE,Ceará,grape,2021,1
+Brazil,CE,Ceará,lemon_lime,2018,1
+Brazil,CE,Ceará,lemon_lime,2019,1
+Brazil,CE,Ceará,lemon_lime,2020,1
+Brazil,CE,Ceará,lemon_lime,2021,1
+Brazil,CE,Ceará,melon,2018,4
+Brazil,CE,Ceará,melon,2019,3
+Brazil,CE,Ceará,melon,2020,2
+Brazil,CE,Ceará,melon,2021,3
+Brazil,CE,Ceará,melon,2022,3
+Brazil,CE,Ceará,papaya,2018,3
+Brazil,CE,Ceará,papaya,2019,3
+Brazil,CE,Ceará,papaya,2020,2
+Brazil,CE,Ceará,papaya,2021,3
+Brazil,CE,Ceará,papaya,2022,2
+Brazil,ES,Espírito Santo,lemon_lime,2021,1
+Brazil,ES,Espírito Santo,papaya,2018,7
+Brazil,ES,Espírito Santo,papaya,2019,6
+Brazil,ES,Espírito Santo,papaya,2020,7
+Brazil,ES,Espírito Santo,papaya,2021,9
+Brazil,ES,Espírito Santo,papaya,2022,9
+Brazil,MG,Minas Gerais,avocado,2022,5
+Brazil,MG,Minas Gerais,grape,2018,1
+Brazil,MG,Minas Gerais,grape,2019,6
+Brazil,MG,Minas Gerais,grape,2020,3
+Brazil,MG,Minas Gerais,grape,2021,2
+Brazil,MG,Minas Gerais,grape,2022,2
+Brazil,MG,Minas Gerais,lemon_lime,2018,10
+Brazil,MG,Minas Gerais,lemon_lime,2019,15
+Brazil,MG,Minas Gerais,lemon_lime,2020,21
+Brazil,MG,Minas Gerais,lemon_lime,2021,18
+Brazil,MG,Minas Gerais,lemon_lime,2022,17
+Brazil,MG,Minas Gerais,mango,2018,1
+Brazil,MG,Minas Gerais,mango,2019,1
+Brazil,MG,Minas Gerais,mango,2020,3
+Brazil,MG,Minas Gerais,mango,2021,4
+Brazil,MG,Minas Gerais,mango,2022,2
+Brazil,MG,Minas Gerais,papaya,2019,1
+Brazil,MG,Minas Gerais,papaya,2020,2
+Brazil,MG,Minas Gerais,papaya,2021,4
+Brazil,MG,Minas Gerais,papaya,2022,3
+Brazil,PA,Pará,lemon_lime,2018,4
+Brazil,PA,Pará,lemon_lime,2019,4
+Brazil,PA,Pará,lemon_lime,2021,2
+Brazil,PA,Pará,lemon_lime,2022,2
+Brazil,PB,Paraíba,lemon_lime,2018,1
+Brazil,PB,Paraíba,lemon_lime,2019,1
+Brazil,PB,Paraíba,lemon_lime,2021,1
+Brazil,PB,Paraíba,mango,2022,1
+Brazil,PB,Paraíba,melon,2021,1
+Brazil,PB,Paraíba,papaya,2018,1
+Brazil,PB,Paraíba,papaya,2019,1
+Brazil,PB,Paraíba,papaya,2020,1
+Brazil,PB,Paraíba,papaya,2021,1
+Brazil,PB,Paraíba,papaya,2022,1
+Brazil,PE,Pernambuco,grape,2018,88
+Brazil,PE,Pernambuco,grape,2019,92
+Brazil,PE,Pernambuco,grape,2020,94
+Brazil,PE,Pernambuco,grape,2021,130
+Brazil,PE,Pernambuco,grape,2022,143
+Brazil,PE,Pernambuco,lemon_lime,2018,36
+Brazil,PE,Pernambuco,lemon_lime,2019,39
+Brazil,PE,Pernambuco,lemon_lime,2020,44
+Brazil,PE,Pernambuco,lemon_lime,2021,53
+Brazil,PE,Pernambuco,lemon_lime,2022,2
+Brazil,PE,Pernambuco,mango,2022,48
+Brazil,PE,Pernambuco,melon,2020,1
+Brazil,PR,Paraná,avocado,2022,1
+Brazil,RJ,Rio de Janeiro,lemon_lime,2022,1
+Brazil,RN,Rio Grande do Norte,avocado,2018,14
+Brazil,RN,Rio Grande do Norte,avocado,2019,12
+Brazil,RN,Rio Grande do Norte,avocado,2020,18
+Brazil,RN,Rio Grande do Norte,avocado,2021,16
+Brazil,RN,Rio Grande do Norte,grape,2018,1
+Brazil,RN,Rio Grande do Norte,grape,2019,1
+Brazil,RN,Rio Grande do Norte,grape,2020,1
+Brazil,RN,Rio Grande do Norte,grape,2021,1
+Brazil,RN,Rio Grande do Norte,grape,2022,1
+Brazil,RN,Rio Grande do Norte,lemon_lime,2018,1
+Brazil,RN,Rio Grande do Norte,lemon_lime,2019,1
+Brazil,RN,Rio Grande do Norte,lemon_lime,2020,1
+Brazil,RN,Rio Grande do Norte,lemon_lime,2021,1
+Brazil,RN,Rio Grande do Norte,mango,2022,1
+Brazil,RN,Rio Grande do Norte,melon,2018,17
+Brazil,RN,Rio Grande do Norte,melon,2019,15
+Brazil,RN,Rio Grande do Norte,melon,2020,18
+Brazil,RN,Rio Grande do Norte,melon,2021,19
+Brazil,RN,Rio Grande do Norte,melon,2022,24
+Brazil,RN,Rio Grande do Norte,papaya,2018,1
+Brazil,RN,Rio Grande do Norte,papaya,2019,3
+Brazil,RN,Rio Grande do Norte,papaya,2020,4
+Brazil,RN,Rio Grande do Norte,papaya,2021,7
+Brazil,RN,Rio Grande do Norte,papaya,2022,1
+Brazil,RS,Rio Grande do Sul,apple,2018,5
+Brazil,RS,Rio Grande do Sul,apple,2019,2
+Brazil,RS,Rio Grande do Sul,apple,2020,2
+Brazil,RS,Rio Grande do Sul,apple,2021,3
+Brazil,RS,Rio Grande do Sul,apple,2022,2
+Brazil,RS,Rio Grande do Sul,grape,2021,1
+Brazil,RS,Rio Grande do Sul,grape,2022,1
+Brazil,RS,Rio Grande do Sul,lemon_lime,2018,1
+Brazil,RS,Rio Grande do Sul,lemon_lime,2019,1
+Brazil,RS,Rio Grande do Sul,lemon_lime,2020,1
+Brazil,RS,Rio Grande do Sul,lemon_lime,2021,1
+Brazil,RS,Rio Grande do Sul,mango,2022,1
+Brazil,SC,Santa Catarina,apple,2018,17
+Brazil,SC,Santa Catarina,apple,2019,12
+Brazil,SC,Santa Catarina,apple,2020,22
+Brazil,SC,Santa Catarina,apple,2021,25
+Brazil,SC,Santa Catarina,apple,2022,27
+Brazil,SE,Sergipe,lemon_lime,2018,1
+Brazil,SE,Sergipe,lemon_lime,2019,1
+Brazil,SE,Sergipe,lemon_lime,2020,1
+Brazil,SE,Sergipe,lemon_lime,2021,1
+Brazil,SE,Sergipe,lemon_lime,2022,1
+Brazil,SP,São Paulo,apple,2018,1
+Brazil,SP,São Paulo,apple,2019,1
+Brazil,SP,São Paulo,avocado,2022,15
+Brazil,SP,São Paulo,grape,2021,1
+Brazil,SP,São Paulo,lemon_lime,2018,35
+Brazil,SP,São Paulo,lemon_lime,2019,69
+Brazil,SP,São Paulo,lemon_lime,2020,47
+Brazil,SP,São Paulo,lemon_lime,2021,58
+Brazil,SP,São Paulo,lemon_lime,2022,61
+Brazil,SP,São Paulo,mango,2018,5
+Brazil,SP,São Paulo,mango,2019,12
+Brazil,SP,São Paulo,mango,2020,14
+Brazil,SP,São Paulo,mango,2021,10
+Brazil,SP,São Paulo,mango,2022,4
+Brazil,SP,São Paulo,papaya,2019,1
+Brazil,SP,São Paulo,papaya,2020,2
+Brazil,SP,São Paulo,papaya,2021,3
+Brazil,SP,São Paulo,papaya,2022,2
+Chile,I,Tarapacá,lemon_lime,2018,7
+Chile,I,Tarapacá,lemon_lime,2021,1
+Chile,III,Atacama,grape,2018,48
+Chile,III,Atacama,grape,2019,46
+Chile,III,Atacama,grape,2020,51
+Chile,III,Atacama,grape,2021,44
+Chile,III,Atacama,grape,2022,41
+Chile,IV,Coquimbo,apple,2018,1
+Chile,IV,Coquimbo,apple,2019,1
+Chile,IV,Coquimbo,apple,2020,1
+Chile,IV,Coquimbo,apple,2021,2
+Chile,IV,Coquimbo,apple,2022,2
+Chile,IV,Coquimbo,avocado,2022,39
+Chile,IV,Coquimbo,grape,2018,127
+Chile,IV,Coquimbo,grape,2019,129
+Chile,IV,Coquimbo,grape,2020,143
+Chile,IV,Coquimbo,grape,2021,127
+Chile,IV,Coquimbo,grape,2022,96
+Chile,IV,Coquimbo,lemon_lime,2018,14
+Chile,IV,Coquimbo,lemon_lime,2019,16
+Chile,IV,Coquimbo,lemon_lime,2020,20
+Chile,IV,Coquimbo,lemon_lime,2021,18
+Chile,IV,Coquimbo,lemon_lime,2022,20
+Chile,IV,Coquimbo,mango,2018,48
+Chile,IV,Coquimbo,mango,2019,55
+Chile,IV,Coquimbo,mango,2020,45
+Chile,IV,Coquimbo,mango,2021,47
+Chile,IV,Coquimbo,papaya,2019,1
+Chile,IV,Coquimbo,papaya,2020,1
+Chile,IV,Coquimbo,papaya,2021,1
+Chile,IV,Coquimbo,papaya,2022,2
+Chile,IX,La Araucanía,apple,2018,32
+Chile,IX,La Araucanía,apple,2019,28
+Chile,IX,La Araucanía,apple,2020,26
+Chile,IX,La Araucanía,apple,2021,26
+Chile,IX,La Araucanía,apple,2022,23
+Chile,RM,Metropolitana de Santiago,apple,2018,19
+Chile,RM,Metropolitana de Santiago,apple,2019,21
+Chile,RM,Metropolitana de Santiago,apple,2020,17
+Chile,RM,Metropolitana de Santiago,apple,2021,18
+Chile,RM,Metropolitana de Santiago,apple,2022,22
+Chile,RM,Metropolitana de Santiago,avocado,2022,61
+Chile,RM,Metropolitana de Santiago,grape,2018,131
+Chile,RM,Metropolitana de Santiago,grape,2019,129
+Chile,RM,Metropolitana de Santiago,grape,2020,119
+Chile,RM,Metropolitana de Santiago,grape,2021,111
+Chile,RM,Metropolitana de Santiago,grape,2022,109
+Chile,RM,Metropolitana de Santiago,lemon_lime,2018,74
+Chile,RM,Metropolitana de Santiago,lemon_lime,2019,95
+Chile,RM,Metropolitana de Santiago,lemon_lime,2020,93
+Chile,RM,Metropolitana de Santiago,lemon_lime,2021,92
+Chile,RM,Metropolitana de Santiago,lemon_lime,2022,94
+Chile,RM,Metropolitana de Santiago,mango,2018,64
+Chile,RM,Metropolitana de Santiago,mango,2019,75
+Chile,RM,Metropolitana de Santiago,mango,2020,66
+Chile,RM,Metropolitana de Santiago,mango,2021,65
+Chile,V,Valparaíso,apple,2018,4
+Chile,V,Valparaíso,apple,2019,9
+Chile,V,Valparaíso,apple,2020,7
+Chile,V,Valparaíso,apple,2021,8
+Chile,V,Valparaíso,apple,2022,3
+Chile,V,Valparaíso,avocado,2022,162
+Chile,V,Valparaíso,grape,2018,225
+Chile,V,Valparaíso,grape,2019,218
+Chile,V,Valparaíso,grape,2020,193
+Chile,V,Valparaíso,grape,2021,195
+Chile,V,Valparaíso,grape,2022,168
+Chile,V,Valparaíso,lemon_lime,2018,49
+Chile,V,Valparaíso,lemon_lime,2019,56
+Chile,V,Valparaíso,lemon_lime,2020,58
+Chile,V,Valparaíso,lemon_lime,2021,59
+Chile,V,Valparaíso,lemon_lime,2022,52
+Chile,V,Valparaíso,mango,2018,179
+Chile,V,Valparaíso,mango,2019,207
+Chile,V,Valparaíso,mango,2020,178
+Chile,V,Valparaíso,mango,2021,171
+Chile,VI,O'Higgins,apple,2018,210
+Chile,VI,O'Higgins,apple,2019,219
+Chile,VI,O'Higgins,apple,2020,196
+Chile,VI,O'Higgins,apple,2021,178
+Chile,VI,O'Higgins,apple,2022,169
+Chile,VI,O'Higgins,avocado,2022,25
+Chile,VI,O'Higgins,grape,2018,290
+Chile,VI,O'Higgins,grape,2019,278
+Chile,VI,O'Higgins,grape,2020,280
+Chile,VI,O'Higgins,grape,2021,261
+Chile,VI,O'Higgins,grape,2022,264
+Chile,VI,O'Higgins,lemon_lime,2018,11
+Chile,VI,O'Higgins,lemon_lime,2019,15
+Chile,VI,O'Higgins,lemon_lime,2020,15
+Chile,VI,O'Higgins,lemon_lime,2021,17
+Chile,VI,O'Higgins,lemon_lime,2022,16
+Chile,VI,O'Higgins,mango,2018,14
+Chile,VI,O'Higgins,mango,2019,16
+Chile,VI,O'Higgins,mango,2020,18
+Chile,VI,O'Higgins,mango,2021,21
+Chile,VII,Maule,apple,2018,264
+Chile,VII,Maule,apple,2019,279
+Chile,VII,Maule,apple,2020,268
+Chile,VII,Maule,apple,2021,262
+Chile,VII,Maule,apple,2022,239
+Chile,VII,Maule,avocado,2022,2
+Chile,VII,Maule,grape,2018,16
+Chile,VII,Maule,grape,2019,18
+Chile,VII,Maule,grape,2020,19
+Chile,VII,Maule,grape,2021,18
+Chile,VII,Maule,grape,2022,16
+Chile,VII,Maule,lemon_lime,2018,1
+Chile,VII,Maule,mango,2018,2
+Chile,VII,Maule,mango,2019,1
+Chile,VII,Maule,mango,2020,2
+Chile,VII,Maule,mango,2021,1
+Chile,VIII,Biobío,apple,2018,17
+Chile,VIII,Biobío,apple,2019,8
+Chile,VIII,Biobío,apple,2020,9
+Chile,VIII,Biobío,apple,2021,9
+Chile,VIII,Biobío,apple,2022,11
+Chile,VIII,Biobío,grape,2018,1
+Chile,VIII,Biobío,grape,2022,1
+Chile,X,Los Lagos,lemon_lime,2021,1
+Chile,X,Los Lagos,lemon_lime,2022,1
+Chile,XVI,Ñuble,apple,2018,10
+Chile,XVI,Ñuble,apple,2019,12
+Chile,XVI,Ñuble,apple,2020,12
+Chile,XVI,Ñuble,apple,2021,11
+Chile,XVI,Ñuble,apple,2022,9
+Chile,XVI,Ñuble,grape,2021,1

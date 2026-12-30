@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "GLOBALG.A.P. certification and fruit exports: replication code and data"
+message: "If you use this code or data, please cite the article."
+type: software
+authors:
+  - family-names: Virtuoso
+    given-names: Lucas Duarte
+    orcid: "https://orcid.org/0009-0004-3900-3767"
+repository-code: "https://github.com/LucasDVirtuoso/GLOBALGAP"
+preferred-citation:
+  type: article
+  title: "Certificação GLOBALG.A.P. e exportações de frutas: evidências regionais para Brasil, Chile e Argentina (2018–2022)"
+  authors:
+    - family-names: Virtuoso
+      given-names: Lucas Duarte
+      orcid: "https://orcid.org/0009-0004-3900-3767"
+    - family-names: Mendonça
+      given-names: Talles Girardi de
+      orcid: "https://orcid.org/0000-0003-4379-1562"
+  journal: "DRd – Desenvolvimento Regional em debate"
+  issn: "2237-9029"
+  volume: 16
+  start: 846
+  end: 871
+  year: 2026
+  doi: "10.24302/drd.v16.5994"
